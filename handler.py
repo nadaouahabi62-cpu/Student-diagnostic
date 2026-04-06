@@ -43,12 +43,12 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 log = logging.getLogger(__name__)
 
 # ── Constants ────────────────────────────────────────────────────
-REQUIRED_MODELS      = ["qwen2.5vl:7b-q8_0", "qwen2.5:7b-instruct-q4_K_M"]
+REQUIRED_MODELS      = ["qwen2.5vl:7b-q4_K_M", "qwen2.5:7b-instruct-q4_K_M"]
 OLLAMA_MANIFEST_BASE = "/runpod-volume/ollama-models/manifests/registry.ollama.ai/library"
 HF_CACHE_DIR         = "/runpod-volume/hf-cache/huggingface"
 TROCR_CHECKPOINT     = "microsoft/trocr-base-handwritten"
 OLLAMA_URL           = "http://127.0.0.1:11434"
-VISION_MODEL         = _os.environ.get("VISION_MODEL", "qwen2.5vl:7b-q8_0")
+VISION_MODEL         = _os.environ.get("VISION_MODEL", "qwen2.5vl:7b-q4_K_M")
 TEXT_MODEL           = _os.environ.get("TEXT_MODEL",   "qwen2.5:7b-instruct-q4_K_M")
 
 # FIX 3: these must match the largest num_ctx your real requests ever use.
